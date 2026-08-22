@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="shortcut_screen_overlay"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_overlay_short"
+        android:shortcutLongLabel="@string/shortcut_overlay_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.focusdraw.app"
+            android:targetClass="com.focusdraw.app.MainActivity">
+            <extra android:name="route" android:value="/overlay" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="shortcut_whiteboard"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_whiteboard_short"
+        android:shortcutLongLabel="@string/shortcut_whiteboard_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.focusdraw.app"
+            android:targetClass="com.focusdraw.app.MainActivity">
+            <extra android:name="route" android:value="/whiteboard" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="shortcut_blackboard"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_blackboard_short"
+        android:shortcutLongLabel="@string/shortcut_blackboard_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.focusdraw.app"
+            android:targetClass="com.focusdraw.app.MainActivity">
+            <extra android:name="route" android:value="/blackboard" />
+        </intent>
+    </shortcut>
+</shortcuts>

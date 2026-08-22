@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusDraw Pro</string>
+    <string name="shortcut_overlay_short">Coret Layar</string>
+    <string name="shortcut_overlay_long">Coret di Atas Layar Langsung</string>
+    <string name="shortcut_whiteboard_short">Papan Tulis</string>
+    <string name="shortcut_whiteboard_long">Buka Papan Tulis Putih</string>
+    <string name="shortcut_blackboard_short">Papan Hitam</string>
+    <string name="shortcut_blackboard_long">Buka Papan Tulis Hitam OLED</string>
+    <string name="tile_label">Coret Layar</string>
+</resources>
